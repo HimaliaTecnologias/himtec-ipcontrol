@@ -9,7 +9,7 @@ public class Main {
 
     public static void main(String[] args) {
         //String startIP = "190.214.25.254";
-        //String endIP = "190.214.0.1";
+        //String endIP = "1910.214.0.1";
 
         String startIP = "188.171.254.254";
         String endIP = "188.171.1.1";
